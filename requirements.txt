@@ -1,0 +1,6 @@
+pandas
+numpy
+streamlit
+faker
+sqlalchemy
+openpyxl
